@@ -16,6 +16,7 @@ Supported Frameworks:
 - Mistral AI: Chat API with tool calls
 - Semantic Kernel: Microsoft's AI orchestration framework
 - PydanticAI: Model-agnostic agents with tool governance
+- Strands Agents: AWS agent framework with native InterventionHandler
 
 Usage:
     # LangChain
@@ -111,6 +112,8 @@ _LAZY_ADAPTER_MAP: dict[str, tuple[str, str]] = {
     "SemanticKernelWrapper": (".semantic_kernel_adapter", "SemanticKernelWrapper"),
     "SmolagentsGovernanceCallback": (".smolagents_adapter", "GovernanceStepCallback"),
     "SmolagentsKernel": (".smolagents_adapter", "SmolagentsKernel"),
+    "StrandsKernel": (".strands_adapter", "StrandsKernel"),
+    "StrandsGovernanceHandler": (".strands_adapter", "GovernanceInterventionHandler"),
 }
 
 
@@ -234,6 +237,9 @@ __all__ = [
     # Smolagents
     "SmolagentsKernel",
     "SmolagentsGovernanceCallback",
+    # Strands Agents
+    "StrandsKernel",
+    "StrandsGovernanceHandler",
     # Microsoft Agent Framework (MAF)
     "MAFRuntimeGovernanceMiddleware",
     "MAFCapabilityGuardMiddleware",
